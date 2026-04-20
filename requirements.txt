@@ -1,0 +1,36 @@
+# Core Dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# LLM & Agent Framework
+openai==1.10.0
+langgraph==0.0.20
+langchain==0.1.6
+langchain-openai==0.0.5
+
+# Database
+aiosqlite==0.19.0
+
+# UI Framework
+streamlit==1.30.0
+
+# Background Tasks & Async
+celery==5.3.6
+redis==5.0.1
+
+# Email Notifications
+python-multipart==0.0.6
+email-validator==2.1.0
+
+# Utilities
+python-dotenv==1.0.0
+httpx==0.26.0
+
+# Development & Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+black==24.1.1
+ruff==0.1.14
